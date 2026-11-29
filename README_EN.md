@@ -1,0 +1,55 @@
+# Kali-Installer Build-Script (Ubuntu Compatible Version / Versión Compatible con Ubuntu)
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Kali Linux installer ISO builder, via simple-cdd (with debian-cd).
+
+## Main files
+
+- `build-in-container.sh`
+- `build.sh`
+- `packaging/build-release.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/kali-installer-ubuver.git
+cd kali-installer-ubuver
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git ls-remote github refs/heads/main
+git ls-remote origin refs/heads/main
+wget https://zoom.us/client/latest/zoom_amd64.deb -O zoom.deb
+cp zoom.deb simple-cdd/local_packages/
+sudo build_ins_kali -v everything
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/kali-installer-ubuver`
+- GitLab: `essential_repos/kali-installer-ubuver`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
