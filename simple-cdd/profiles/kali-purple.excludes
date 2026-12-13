@@ -1,6 +1,7 @@
 # Remove some big packages that are not strictly mandatory,
 # otherwise the iso is too big
 fonts-noto-extra
+fonts-noto-cjk
 fonts-noto-cjk-extra
 fonts-noto-ui-extra
 kali-undercover
