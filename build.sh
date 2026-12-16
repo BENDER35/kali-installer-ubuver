@@ -398,8 +398,8 @@ create_image() {
   ## is no size limit for this one.
   if [ "${VARIANT}" != "everything" ]; then
     debug "exclude packages for !everything variants"
-    vrun "echo chromium" | tee -a ./simple-cdd/profiles/kali.excludes
-    vrun "echo chromium-driver" | tee -a ./simple-cdd/profiles/kali.excludes
+    vrun echo "chromium" | tee -a ./simple-cdd/profiles/kali.excludes
+    vrun echo "chromium-driver" | tee -a ./simple-cdd/profiles/kali.excludes
   fi
 
   #
