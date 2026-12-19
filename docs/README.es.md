@@ -1,5 +1,7 @@
 # kali-installer-ubuver
 
+![Logo](logo.svg)
+
 Proyecto **kali-installer-ubuver**, disponible para Linux, Windows, Android (APK) y Termux.
 
 - Código: https://github.com/BENDER35/kali-installer-ubuver
