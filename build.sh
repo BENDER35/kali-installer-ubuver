@@ -556,6 +556,16 @@ EOF
     vrun echo "grub-efi-arm64" | tee -a ./simple-cdd/profiles/kali.downloads
   fi
 
+  ## We remove some big packages because we want to keep the ISO under a
+  ## certain size. We need to pick packages that are only Recommended, not
+  ## Required. That does not apply to the 'everything' image though, there
+  ## is no size limit for this one.
+  if [ "${VARIANT}" != "everything" ]; then
+    debug "exclude packages for !everything variants"
+    vrun echo "chromium" | tee -a ./simple-cdd/profiles/kali.excludes
+    vrun echo "chromium-driver" | tee -a ./simple-cdd/profiles/kali.excludes
+  fi
+
   #
   ## Build
   #
